@@ -1,6 +1,6 @@
 Welcome to the units_converter_extension wiki docs !
 
-#### "What" and "How" Docs
+# "How" Docs:
 
 <div>
 <nav>
@@ -9,6 +9,12 @@ Welcome to the units_converter_extension wiki docs !
 </div>
 
 
-#### "Why" and "Why not" Docs
+# "Why" Docs:
 
-Think about the case when you shopping on Amazon. When you want to purchase Dumbbells on the website, the weight unit is somewhat you are not familiar with. You will google search the conversion of two units. But now, we have units converter, helping you to covert the unit by a single select with the mouse.
+- **Instant Conversions**: Quickly convert units by simply highlighting them on any webpage, saving time and reducing effort.
+- **Comprehensive Unit Support**: Covers a wide range of units, including currency, length, area, temperature, and more—perfect for shopping, scientific research, and everyday tasks.
+- **On-the-Go Accessibility**: Always available in your Chrome browser, ready for any unit conversion without needing external tools or searches.
+- **Custom Unit Creation**: Define and save custom units for niche or specific fields, tailoring the tool to personal needs.
+- **Historical Exchange Rate Tracking**: Check past exchange rates directly from the extension, useful for finance tracking or travel planning.
+- **User-Friendly Design**: Clean, intuitive interface with light and dark modes to suit any environment or preference.
+- **No Disruptions to Workflow**: Converts directly on the page, allowing for smooth, uninterrupted browsing and research.
